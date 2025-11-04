@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscaminas - SeergioCorp</title>
+  <link rel="stylesheet" href="buscaminas.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Buscaminas</h1>
+
+    <div class="controls">
+      <label>Filas <input id="rows" type="number" value="9" min="5" max="30"></label>
+      <label>Columnas <input id="cols" type="number" value="9" min="5" max="30"></label>
+      <label>Minas <input id="mines" type="number" value="10" min="1"></label>
+      <button id="startBtn" type="button">Iniciar</button>
+      <button id="resetBtn" type="button">Reiniciar</button>
+    </div>
+
+    <div class="status">
+      <div id="minesLeft" class="badge">Minas: 0</div>
+      <div id="timer" class="badge">Tiempo: 0s</div>
+      <div id="message" class="badge">Estado: —</div>
+    </div>
+
+    <div id="board" class="grid"></div>
+
+    <p class="small">Haz clic para descubrir, clic derecho o Ctrl+clic para poner bandera.</p>
+  </div>
+  <script src="buscaminas.js"></script>
+</body>
+</html>
